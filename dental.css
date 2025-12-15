@@ -1,0 +1,140 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.container h1{
+    color: brown;
+    background-color:rgb(150, 138, 121);
+    font-size: 70px;
+    border-radius: 20px;
+}
+.container{
+    background-image: url('https://dentistguwahati.in/wp-content/uploads/2022/12/Dental-Clinics.jpg');
+    background-size: cover;
+    display: flex;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+}
+.col h1{
+    color:red;
+}
+.row{
+    display:  flex;    
+    padding: 10px 50px;
+}
+.col{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.col img{
+    width: 80%;
+    border-radius: 100%;
+    margin: auto;
+}
+.col p{
+    text-align: justify;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button{
+    width: 200px;
+    padding: 10px;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(43, 125, 226);
+    color: aliceblue;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(8, 51, 91);
+}
+.card{
+    width: 17rem;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: rgb(237, 208, 170);
+}
+.card img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+.card-body{
+    padding: 10px;
+}
+.col iframe{
+    height: 250px;
+    width: 450px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: auto;
+}
+.form-item{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+.form-item label{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.form-item input, .form-item textarea{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    display: flex;
+    justify-content: center;
+}
+.bi-youtube{
+    color: red;
+    font-size: 30px;
+    margin:10px
+}
+.bi-facebook{
+    color: blue;
+    font-size: 30px;
+    margin:10px
+}
+.bi-whatsapp{
+    color: green;
+    font-size: 30px;
+    margin:10px
+}
+.bi-instagram{
+    color: blueviolet;
+    font-size: 30px;
+    margin: 10px;
+}
+#map {
+    margin-top: 20px;
+}
+.col ul{
+    length: 200px;
+    width: 500px;
+    text-emphasis: center;
+    justify-content: center;
+}
+iframe{
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+ul{
+    list-style: none;
+    padding: 5px 0;
+    font-size: 18px;
+}
+i{
+    color: rgb(43, 125, 226);
+    margin-right: 10px;
+    font-size: 22px;
+}
